@@ -28,3 +28,5 @@ This is a static HTML/CSS/JavaScript site and requires no build command for Verc
 
 
 Latest design update: personal header uses name only (no personal/company logo); Serve Ease symbol and wordmark are paired; Academy has a matching branded lockup; curved cards, floating details, smooth scrolling, scroll reveals and scroll-responsive moving text ribbons are included.
+
+- `assets/leadership-doha-skyline.jpg` — illustrative Doha skyline visual used in the Leadership section.
