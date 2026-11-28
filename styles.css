@@ -94,3 +94,55 @@ html{scroll-behavior:smooth}
 /* Explicit hero wave fill fallback */
 .hero-wave svg path{fill:#ffffff!important}
 .hero-wave{background:transparent}
+
+
+/* HERO PORTRAIT — circular photo crop */
+.hero-person{
+  min-height:500px;
+  align-items:center;
+  justify-content:center;
+}
+.hero-person img{
+  width:min( min(34vw, 440px), 82vw);
+  height:min( min(34vw, 440px), 82vw);
+  max-width:none;
+  object-fit:cover;
+  object-position:center 22%;
+  border-radius:50%;
+  border:8px solid rgba(255,255,255,.96);
+  background:#fff;
+  box-shadow:0 22px 55px rgba(0,20,45,.28);
+  filter:none;
+  mask-image:none;
+  -webkit-mask-image:none;
+  z-index:2;
+}
+.portrait-backdrop{
+  width:min( min(36vw, 466px), 88vw);
+  height:min( min(36vw, 466px), 88vw);
+  bottom:50%;
+  transform:translateY(50%);
+  border-radius:50%;
+}
+.portrait-ring{
+  width:min( min(39vw, 500px), 94vw);
+  height:min( min(39vw, 500px), 94vw);
+  bottom:50%;
+  transform:translateY(50%);
+  border-radius:50%;
+}
+.portrait-tag{left:2%;bottom:12%}
+@media(max-width:900px){
+  .hero-person{min-height:390px}
+  .hero-person img{width:min(72vw,380px);height:min(72vw,380px);object-position:center 20%}
+  .portrait-backdrop{width:min(76vw,400px);height:min(76vw,400px)}
+  .portrait-ring{width:min(82vw,430px);height:min(82vw,430px)}
+  .portrait-tag{left:0;bottom:7%}
+}
+@media(max-width:560px){
+  .hero-person{min-height:320px}
+  .hero-person img{width:min(76vw,300px);height:min(76vw,300px);border-width:6px}
+  .portrait-backdrop{width:min(80vw,320px);height:min(80vw,320px)}
+  .portrait-ring{width:min(86vw,344px);height:min(86vw,344px)}
+  .portrait-tag{left:0;bottom:3%;padding:9px 12px}
+}
