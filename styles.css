@@ -240,3 +240,88 @@ html{scroll-behavior:smooth}
   .academy-brand{min-height:105px}
   .academy-logo{height:105px;width:min(100%,230px)}
 }
+
+
+/* FINAL FIX: keep Academy enquiry link below all card content */
+.venture-grid > .venture-card{
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:flex-start !important;
+  justify-content:flex-start !important;
+  min-height:410px !important;
+  padding-bottom:32px !important;
+}
+.venture-grid > .venture-card .chips{
+  display:flex !important;
+  flex-wrap:wrap !important;
+  margin-top:18px !important;
+  margin-bottom:24px !important;
+  position:static !important;
+}
+.venture-grid > .venture-card > a{
+  position:relative !important;
+  inset:auto !important;
+  left:auto !important;
+  right:auto !important;
+  top:auto !important;
+  bottom:auto !important;
+  display:inline-flex !important;
+  width:max-content !important;
+  margin-top:auto !important;
+  padding-top:10px !important;
+  padding-bottom:8px !important;
+  line-height:1.5 !important;
+  clear:both !important;
+  z-index:2 !important;
+}
+.venture-grid > .dark-card > a{
+  color:#fff !important;
+  border-bottom:1px solid #a8cce8 !important;
+}
+.venture-grid > .venture-card .academy-brand{
+  flex:0 0 auto !important;
+  min-height:118px !important;
+  margin:0 0 18px !important;
+  overflow:visible !important;
+}
+.venture-grid > .venture-card .academy-logo{
+  display:block !important;
+  width:min(100%,270px) !important;
+  height:118px !important;
+  object-fit:contain !important;
+  object-position:left center !important;
+}
+@media(max-width:700px){
+  .venture-grid > .venture-card{
+    min-height:0 !important;
+    padding:26px !important;
+  }
+  .venture-grid > .venture-card > a{
+    margin-top:24px !important;
+  }
+  .venture-grid > .venture-card .academy-brand{
+    min-height:100px !important;
+  }
+  .venture-grid > .venture-card .academy-logo{
+    width:min(100%,230px) !important;
+    height:100px !important;
+  }
+}
+
+
+/* Scroll-triggered text and section reveals: replay on every scroll pass */
+.reveal{opacity:0;transform:translate3d(0,34px,0);filter:blur(2px);transition:opacity .75s ease,transform .85s cubic-bezier(.18,.72,.2,1),filter .75s ease;will-change:opacity,transform;}
+.reveal.visible{opacity:1;transform:translate3d(0,0,0);filter:blur(0);}
+.hero-copy.reveal{transition-delay:.06s;}
+.highlights>div.reveal:nth-child(2){transition-delay:.12s;}
+.highlights>div.reveal:nth-child(3){transition-delay:.22s;}
+.venture-card.reveal>*{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .65s cubic-bezier(.18,.72,.2,1);}
+.venture-card.reveal.visible>*{opacity:1;transform:translateY(0);}
+.venture-card.reveal.visible>*:nth-child(1){transition-delay:.04s;}
+.venture-card.reveal.visible>*:nth-child(2){transition-delay:.10s;}
+.venture-card.reveal.visible>*:nth-child(3){transition-delay:.16s;}
+.venture-card.reveal.visible>*:nth-child(4){transition-delay:.22s;}
+.venture-card.reveal.visible>*:nth-child(5){transition-delay:.28s;}
+.venture-card.reveal.visible>*:nth-child(6){transition-delay:.34s;}
+.value.reveal{transform:translate3d(0,18px,0);}
+@media(prefers-reduced-motion:reduce){.reveal,.venture-card.reveal>*{opacity:1!important;transform:none!important;filter:none!important;transition:none!important;}}
