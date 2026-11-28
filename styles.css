@@ -202,3 +202,41 @@ html{scroll-behavior:smooth}
   .leadership-panel{grid-template-columns:1fr;gap:28px}
   .leadership-photo-wrap{max-width:100%;aspect-ratio:16/9}
 }
+
+
+/* Venture cards: prevent enquiry links overlapping the skill chips */
+.venture-card{
+  min-height:430px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+.venture-card>a{
+  position:static;
+  display:inline-flex;
+  align-items:center;
+  margin-top:22px;
+  padding-bottom:7px;
+  font-size:11px;
+}
+.venture-card .chips{
+  margin-top:18px;
+}
+.academy-brand{
+  min-height:126px;
+  height:auto;
+  margin:0 0 16px;
+  display:flex;
+  align-items:center;
+}
+.academy-logo{
+  width:min(100%,270px);
+  height:126px;
+  object-fit:contain;
+  object-position:left center;
+}
+@media(max-width:700px){
+  .venture-card{min-height:0;padding:25px}
+  .academy-brand{min-height:105px}
+  .academy-logo{height:105px;width:min(100%,230px)}
+}
