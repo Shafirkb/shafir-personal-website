@@ -1,44 +1,27 @@
 # Shafir Kottupurath Basheer — Personal Portfolio
 
-A responsive, single-page scrolling personal portfolio with a blue-and-white visual system, curved section shapes, animated reveal transitions, a moving scroll progress bar, and mobile navigation.
+Responsive single-page scrolling personal portfolio with dedicated Doha, Qatar and Kerala, India sections.
 
-## Included
-- `index.html` — complete scrolling portfolio
-- `styles.css` — responsive styling, curves, motion and layout
-- `script.js` — scroll reveal, active navigation, mobile menu and progress bar
-- `assets/shafir-profile.jpg` — the original portrait supplied for this project
+## Project files
+- `index.html` — full portfolio content
+- `styles.css` — blue/white/gold visual design, curved shapes, responsive layout and animations
+- `script.js` — mobile navigation, scroll reveal, active navigation and scroll progress
+- `assets/shafir-profile.jpg` — supplied profile portrait
+- Serve Ease Business Solutions is displayed as a text-only company name (no logo image) in the venture section
+- `assets/doha-qatar.jpg` — AI-generated illustrative Doha waterfront visual
+- `assets/kerala-india.jpg` — AI-generated illustrative Kerala backwater visual
 
-## Preview
-Open `index.html` with VS Code Live Server or another local static server.
+The Doha and Kerala landscape visuals are illustrative AI-generated imagery, not documentary photographs.
 
-## Update the existing GitHub repository
+## Publish to existing GitHub Pages repository
 1. Extract this ZIP.
-2. Open the existing `shafir-personal-website` repository on GitHub.
-3. Choose **Add file → Upload files**.
-4. Upload and replace `index.html`, `styles.css`, `script.js`, and `README.md`.
-5. Upload the complete `assets` folder, including `shafir-profile.jpg`.
-6. Commit the changes to the `main` branch.
+2. Open the existing `shafir-personal-website` GitHub repository.
+3. Upload and replace `index.html`, `styles.css`, `script.js`, and `README.md` at the repository root.
+4. Upload the complete `assets` folder, merging/replacing the files inside it.
+5. Commit the changes to `main`.
+6. Keep GitHub Pages set to `main` and `/(root)`.
 
-Do not create a second repository. Keep the files at the repository root so GitHub Pages can serve `index.html`.
+The existing GitHub Pages URL remains unchanged:
+https://shafirkb.github.io/shafir-personal-website/
 
-## GitHub Pages
-In repository **Settings → Pages**, select:
-- Source: Deploy from a branch
-- Branch: `main`
-- Folder: `/(root)`
-
-Wait for the Pages deployment to finish. The existing Pages URL should update automatically.
-
-## Later updates
-For more gallery images, add genuine photographs supplied by the owner into `assets/` and update the gallery section in `index.html`. Do not use generated or placeholder people as real event photographs.
-
-## Vercel
-When access to the Vercel account is restored, import this same GitHub repository into Vercel. It is a static HTML/CSS/JS site and does not need a build command.
-
-
-## AI-generated gallery
-The gallery includes AI-generated illustrative portrait concepts inspired by the reference image supplied in the conversation. These are clearly labelled as AI-generated visual concepts and must not be presented as documentary photographs of real events. The original supplied portrait remains available as `assets/shafir-profile.jpg`.
-
-
-## Supplied profile and company branding
-The hero/profile portrait uses the original photo supplied by the user. The header and venture cards use the supplied Serve Ease symbol and wordmark files. The gallery includes the original portrait plus AI-generated business-scene concepts, labelled as such.
+This is a static HTML/CSS/JavaScript site and requires no build command for Vercel.
