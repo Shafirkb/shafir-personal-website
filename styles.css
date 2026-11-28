@@ -90,3 +90,7 @@ html{scroll-behavior:smooth}
   .hero:before,.hero:after,.hero-ring,.leadership-panel .monogram,.portrait-tag{animation:none!important}
   .ribbon-track,.statement-track{transform:none!important}
 }
+
+/* Explicit hero wave fill fallback */
+.hero-wave svg path{fill:#ffffff!important}
+.hero-wave{background:transparent}
