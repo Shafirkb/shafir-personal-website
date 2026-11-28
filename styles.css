@@ -325,3 +325,86 @@ html{scroll-behavior:smooth}
 .venture-card.reveal.visible>*:nth-child(6){transition-delay:.34s;}
 .value.reveal{transform:translate3d(0,18px,0);}
 @media(prefers-reduced-motion:reduce){.reveal,.venture-card.reveal>*{opacity:1!important;transform:none!important;filter:none!important;transition:none!important;}}
+
+/* Final desktop scale refinement: give the complete hero composition more presence. */
+@media (min-width: 1200px) {
+  .hero { min-height: 740px; padding: 82px 7% 125px; }
+  .hero-inner { max-width: 1450px; grid-template-columns: 1.08fr .92fr; }
+  .hero-copy { max-width: 720px; }
+  .hero h1 { font-size: clamp(60px, 5.8vw, 86px); line-height: 1.02; }
+  .hero h2 { font-size: 20px; }
+  .hero-intro { max-width: 570px; font-size: 14px; }
+  .hero-person { min-height: 560px; }
+  .hero-person img { height: 560px; max-width: 94%; }
+  .portrait-backdrop { width: min(38vw, 480px); height: min(38vw, 480px); }
+  .portrait-ring { width: min(41vw, 520px); height: min(41vw, 520px); }
+  .portrait-tag { padding: 15px 20px; }
+  .portrait-tag b { font-size: 19px; }
+  .portrait-tag span { font-size: 10px; }
+}
+@media (min-width: 1600px) {
+  .hero { min-height: 790px; }
+  .hero-inner { max-width: 1540px; }
+  .hero h1 { font-size: clamp(76px, 5.4vw, 96px); }
+  .hero-person { min-height: 600px; }
+  .hero-person img { height: 600px; }
+  .portrait-backdrop { width: 510px; height: 510px; }
+  .portrait-ring { width: 550px; height: 550px; }
+}
+
+/* Typography accessibility pass: make all supporting text comfortably readable */
+body{font-size:16px}
+.site-header .brand-name{font-size:13px}
+.site-header .brand-name small{font-size:10px}
+.nav a{font-size:13px}
+.nav-cta{font-size:12px}
+.eyebrow,.section-kicker{font-size:11px}
+.overline{font-size:11px}
+.mini{font-size:10px}
+.hero h2{font-size:21px}
+.roles b{font-size:14px}
+.roles span{font-size:12px}
+.hero-intro{font-size:16px;line-height:1.85}
+.btn{font-size:13px;padding:16px 22px}
+.text-link{font-size:13px}
+.hero-location{font-size:10px}
+.highlights b{font-size:15px}
+.highlights small{font-size:12px}
+.about-text{font-size:15px;line-height:1.9}
+.about-text .lead{font-size:20px}
+.leadership-panel p:not(.mini){font-size:14px;line-height:1.85}
+.section-heading>p{font-size:14px;line-height:1.85}
+.venture-card>p:not(.mini){font-size:14px;line-height:1.85}
+.chips span{font-size:11px;padding:8px 12px}
+.venture-card>a{font-size:13px}
+.academy-brand-name small{font-size:11px}
+.place-copy>p:not(.mini){font-size:15px;line-height:1.9}
+.photo-label{font-size:11px}
+.place-facts span{font-size:12px}
+.place-foot{font-size:10px}
+.value span{font-size:13px}
+.value b{font-size:18px}
+.value small{font-size:13px}
+.contact-grid>div:first-child>p:last-child{font-size:14px;line-height:1.9}
+.contact-details span{font-size:10px}
+.contact-details b{font-size:15px}
+.contact-bottom{font-size:10px}
+footer{font-size:12px}
+.serve-ease-name{font-size:36px}
+.serve-ease-name small{font-size:12px}
+@media(max-width:760px){
+  .nav a{font-size:15px}
+  .hero h1{font-size:clamp(46px,10vw,58px)}
+  .hero-intro{font-size:15px}
+  .hero-location{font-size:10px}
+  .highlights b{font-size:14px}
+  .highlights small{font-size:12px}
+  .venture-card>p:not(.mini),.place-copy>p:not(.mini),.about-text{font-size:14px}
+  .chips span{font-size:10px}
+  .contact-details b{font-size:14px}
+}
+@media(max-width:420px){
+  .hero h1{font-size:42px}
+  .hero h2{font-size:19px}
+  .hero-intro{font-size:14px}
+}
