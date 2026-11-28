@@ -7,7 +7,7 @@ Responsive single-page scrolling personal portfolio with dedicated Doha, Qatar a
 - `styles.css` — blue/white/gold visual design, curved shapes, responsive layout and animations
 - `script.js` — mobile navigation, scroll reveal, active navigation and scroll progress
 - `assets/shafir-profile.jpg` — supplied profile portrait
-- Serve Ease Business Solutions is displayed as a text-only company name (no logo image) in the venture section
+- `assets/serve-ease-symbol.png` and `assets/serve-ease-wordmark.png` appear together as one combined Serve Ease Business Solutions logo lockup
 - `assets/doha-qatar.jpg` — AI-generated illustrative Doha waterfront visual
 - `assets/kerala-india.jpg` — AI-generated illustrative Kerala backwater visual
 
@@ -25,3 +25,6 @@ The existing GitHub Pages URL remains unchanged:
 https://shafirkb.github.io/shafir-personal-website/
 
 This is a static HTML/CSS/JavaScript site and requires no build command for Vercel.
+
+
+Latest design update: personal header uses name only (no personal/company logo); Serve Ease symbol and wordmark are paired; Academy has a matching branded lockup; curved cards, floating details, smooth scrolling, scroll reveals and scroll-responsive moving text ribbons are included.

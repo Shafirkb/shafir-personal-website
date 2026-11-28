@@ -17,3 +17,76 @@
   .venture-brand.serve-ease-brand .brand-symbol{width:43px;height:58px;max-height:58px}
   .venture-brand.serve-ease-brand .brand-wordmark{width:min(180px,70%);height:58px;max-height:58px}
 }
+
+
+/* PERSONAL BRAND HEADER — name only, no company/personal logo */
+.site-header .brand{gap:0}
+.site-header .brand-mark{display:none}
+.site-header .brand-name{font-size:10px;letter-spacing:1.5px;color:#12385f}
+.site-header .brand-name small{font-size:8px;letter-spacing:2.4px}
+
+/* Combined Serve Ease logo lockup: supplied symbol + wordmark together */
+.venture-brand.serve-ease-brand{
+  display:flex;align-items:center;justify-content:flex-start;gap:13px;
+  height:86px;margin-bottom:17px;padding:8px 14px;
+  width:max-content;max-width:100%;border-radius:18px 42px 18px 42px;
+  background:#fff;box-shadow:0 10px 28px #164c7910;
+}
+.venture-brand.serve-ease-brand .brand-symbol{
+  display:block;width:48px;height:66px;max-height:66px;object-fit:contain;
+}
+.venture-brand.serve-ease-brand .brand-wordmark{
+  display:block;width:210px;height:66px;max-height:66px;object-fit:contain;object-position:left center;
+}
+.venture-card{border-radius:22px 7px 22px 7px;transition:transform .55s cubic-bezier(.2,.75,.2,1),box-shadow .55s,border-radius .55s}
+.venture-card:hover{transform:translateY(-9px) rotate(-.25deg);border-radius:8px 26px 8px 26px;box-shadow:0 24px 55px #0c3c641e}
+.venture-card:before{content:"";position:absolute;width:180px;height:180px;border:1px solid #2b80bf20;border-radius:50%;right:-85px;top:-100px;pointer-events:none}
+.dark-card:before{border-color:#ffffff28}
+.venture-card .chips span{transition:transform .25s,background .25s}
+.venture-card .chips span:hover{transform:translateY(-3px);background:#cfe4f6}
+.dark-card .chips span:hover{background:#ffffff35}
+
+/* Academy identity and details */
+.academy-brand{display:flex;align-items:center;gap:13px;height:86px;margin-bottom:17px}
+.academy-symbol{width:58px;height:58px;border-radius:19px 50% 19px 50%;display:grid;place-items:center;
+  background:linear-gradient(140deg,#fff,#d8ebfa);color:#0c5794;font:800 20px Manrope;box-shadow:0 9px 24px #001c3a30;transform:rotate(-5deg)}
+.academy-symbol span{color:#c59b43}
+.academy-brand-name{display:flex;flex-direction:column;gap:4px}
+.academy-brand-name b{font:800 22px Manrope;letter-spacing:-.8px;color:#fff}
+.academy-brand-name small{font:700 9px "DM Sans";letter-spacing:3px;color:#c5e1f7}
+.dark-card h3{font-size:clamp(24px,2.4vw,32px)}
+.dark-card>p:not(.mini){max-width:470px}
+
+/* Floating curves, scroll-linked motion ribbons and soft parallax */
+.scroll-ribbon{overflow:hidden;background:#eff7fd;border-top:1px solid #e1edf7;border-bottom:1px solid #e1edf7;padding:17px 0;white-space:nowrap}
+.ribbon-track{display:flex;align-items:center;justify-content:flex-start;gap:30px;width:max-content;will-change:transform}
+.ribbon-track span,.statement-track span{font:800 10px Manrope;letter-spacing:3px;color:#1b6099}
+.ribbon-track i,.statement-track b{font-style:normal;color:#c59b43;font-size:15px}
+.statement-ribbon{overflow:hidden;background:#eaf4fc;padding:24px 0;white-space:nowrap}
+.statement-track{display:flex;align-items:center;gap:34px;width:max-content;will-change:transform}
+.statement-track span{font-size:13px;letter-spacing:4px;color:#0b477d}
+.hero,.leadership,.doha-section,.contact{isolation:isolate}
+.hero:before,.leadership:before,.doha-section:before,.contact:before{content:"";position:absolute;z-index:-1;width:440px;height:440px;border:1px solid #ffffff20;border-radius:48% 52% 58% 42%;right:-190px;bottom:-230px;animation:slowFloat 14s ease-in-out infinite}
+.hero:after{content:"";position:absolute;z-index:0;width:240px;height:240px;border:1px solid #ffffff25;border-radius:50%;left:-120px;bottom:30px;animation:slowFloat 17s ease-in-out infinite reverse}
+.place-photo{border-radius:26px 8px 26px 8px;transition:border-radius .7s,transform .7s}
+.place-photo:hover{border-radius:8px 30px 8px 30px;transform:translateY(-5px)}
+.leadership-panel{border-radius:9px 34px 9px 34px;box-shadow:0 18px 45px #0c3c6418}
+.leadership-panel .monogram{animation:slowFloat 7s ease-in-out infinite}
+.portrait-tag{animation:slowFloat 6s ease-in-out infinite}
+.hero-ring{animation:ringDrift 18s ease-in-out infinite}
+@keyframes slowFloat{0%,100%{transform:translate3d(0,0,0) rotate(0)}50%{transform:translate3d(0,-13px,0) rotate(3deg)}}
+@keyframes ringDrift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-18px,12px) scale(1.04)}}
+html{scroll-behavior:smooth}
+.reveal{transition:opacity .85s ease,transform .85s cubic-bezier(.18,.7,.2,1)}
+@media(max-width:760px){
+  .venture-brand.serve-ease-brand{height:72px;gap:9px;padding:6px 10px}
+  .venture-brand.serve-ease-brand .brand-symbol{width:40px;height:56px;max-height:56px}
+  .venture-brand.serve-ease-brand .brand-wordmark{width:min(190px,62vw);height:56px;max-height:56px}
+  .academy-brand{height:72px}
+  .academy-symbol{width:50px;height:50px}
+  .academy-brand-name b{font-size:19px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero:before,.hero:after,.hero-ring,.leadership-panel .monogram,.portrait-tag{animation:none!important}
+  .ribbon-track,.statement-track{transform:none!important}
+}
