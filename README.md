@@ -34,3 +34,11 @@ For more gallery images, add genuine photographs supplied by the owner into `ass
 
 ## Vercel
 When access to the Vercel account is restored, import this same GitHub repository into Vercel. It is a static HTML/CSS/JS site and does not need a build command.
+
+
+## AI-generated gallery
+The gallery includes AI-generated illustrative portrait concepts inspired by the reference image supplied in the conversation. These are clearly labelled as AI-generated visual concepts and must not be presented as documentary photographs of real events. The original supplied portrait remains available as `assets/shafir-profile.jpg`.
+
+
+## Supplied profile and company branding
+The hero/profile portrait uses the original photo supplied by the user. The header and venture cards use the supplied Serve Ease symbol and wordmark files. The gallery includes the original portrait plus AI-generated business-scene concepts, labelled as such.
